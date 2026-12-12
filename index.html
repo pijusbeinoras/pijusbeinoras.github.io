@@ -73,6 +73,8 @@
     display: flex; align-items: center; justify-content: center;
     color: var(--muted); font-size: 13px;
   }
+  .shot.has-img { height: auto; padding: 0; border: 1px solid var(--line); overflow: hidden; background: #171717; }
+  .shot.has-img img { display: block; width: 100%; height: auto; }
   .card h3 { font-size: 20px; margin-bottom: 8px; }
   .card p { color: var(--muted); font-size: 15px; margin-bottom: 14px; }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -127,31 +129,17 @@
   <section id="projects">
     <div class="wrap">
       <h2>Projects</h2>
-      <p class="sub">These are sample cards. They will be replaced with your real projects.</p>
+      <p class="sub">Automations I have built.</p>
       <div class="grid">
 
         <article class="card">
-          <div class="shot">Workflow screenshot goes here</div>
-          <h3>Project title 1</h3>
-          <p>A short description: what problem it solved and how it works. For example, automatic intake of enquiries and logging them into a CRM sheet.</p>
-          <div class="chips"><span class="chip">n8n</span><span class="chip">Google Sheets</span></div>
-          <p class="result"><b>Result:</b> a real number or outcome goes here.</p>
-        </article>
-
-        <article class="card">
-          <div class="shot">Demo screenshot goes here</div>
-          <h3>Project title 2</h3>
-          <p>For example, a voice assistant that answers calls and books appointments.</p>
-          <div class="chips"><span class="chip">Vapi</span><span class="chip">ElevenLabs</span></div>
-          <p class="result"><b>Result:</b> a real number or outcome goes here.</p>
-        </article>
-
-        <article class="card">
-          <div class="shot">Screenshot goes here</div>
-          <h3>Project title 3</h3>
-          <p>For example, a financial data report that updates automatically.</p>
-          <div class="chips"><span class="chip">Python</span><span class="chip">Sheets</span></div>
-          <p class="result"><b>Result:</b> a real number or outcome goes here.</p>
+          <a class="shot has-img" href="images/voice-assistant-workflow.png" target="_blank" rel="noopener">
+            <img src="images/voice-assistant-workflow.png" alt="n8n workflow: a new client row in Google Sheets triggers a Vapi AI voice call, and the call report is saved to Google Drive and Google Sheets" loading="lazy">
+          </a>
+          <h3>AI Voice Call Assistant for lead qualification</h3>
+          <p>Built from a trial task for an interior renovation company. When a new client appears in Google Sheets, n8n checks that it is working hours (9:00 to 18:00, Vilnius time) and asks a Vapi AI voice agent to call and qualify the lead. After the call, the recording is saved to Google Drive and the summary is logged to a Calls sheet.</p>
+          <div class="chips"><span class="chip">n8n</span><span class="chip">Vapi</span><span class="chip">Google Sheets</span><span class="chip">Google Drive</span></div>
+          <p class="result"><b>Scope:</b> the full flow from a new lead to a logged call report.</p>
         </article>
 
       </div>
@@ -180,8 +168,7 @@
       <h2>Let's talk</h2>
       <p class="sub">Have an idea or a project in mind? Send me a message.</p>
       <div class="btns">
-        <a class="btn primary" href="mailto:YOUR_EMAIL">Email</a>
-        <a class="btn" href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn primary" href="https://www.linkedin.com/in/pijusbeinoras/" target="_blank" rel="noopener">Message me on LinkedIn</a>
       </div>
     </div>
   </section>
