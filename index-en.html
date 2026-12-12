@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pijus | AI Automation Portfolio</title>
+<meta name="description" content="Pijus, finance student and AI automation builder. Project portfolio.">
+<style>
+  :root {
+    --bg: #0b0d12;
+    --card: #141824;
+    --line: #232a3b;
+    --text: #e8ebf3;
+    --muted: #9aa3b8;
+    --accent: #6ea8ff;
+    --accent2: #8b7bff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+  header.nav {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(11,13,18,.85);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 60px; }
+  .logo { font-weight: 700; letter-spacing: .3px; }
+  .nav nav a { color: var(--muted); margin-left: 22px; font-size: 15px; transition: color .2s; }
+  .nav nav a:hover { color: var(--text); }
+
+  .hero { padding: 110px 0 80px; }
+  .tag {
+    display: inline-block; padding: 6px 14px; border: 1px solid var(--line);
+    border-radius: 999px; color: var(--muted); font-size: 14px; margin-bottom: 24px;
+  }
+  .hero h1 { font-size: clamp(36px, 6vw, 60px); line-height: 1.1; margin-bottom: 20px; }
+  .grad {
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .hero p { color: var(--muted); font-size: 19px; max-width: 620px; margin-bottom: 34px; }
+  .btns { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn {
+    padding: 12px 24px; border-radius: 10px; font-weight: 600; font-size: 15px;
+    border: 1px solid var(--line); transition: transform .2s, border-color .2s;
+  }
+  .btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .btn.primary { background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #0b0d12; border: none; }
+
+  section { padding: 70px 0; }
+  h2 { font-size: 30px; margin-bottom: 8px; }
+  .sub { color: var(--muted); margin-bottom: 36px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 26px; transition: transform .25s, border-color .25s;
+  }
+  .card:hover { transform: translateY(-4px); border-color: var(--accent); }
+  .shot {
+    height: 150px; border-radius: 10px; margin-bottom: 20px;
+    background: linear-gradient(135deg, #1b2236, #121626);
+    border: 1px dashed var(--line);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--muted); font-size: 13px;
+  }
+  .card h3 { font-size: 20px; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 15px; margin-bottom: 14px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    font-size: 12px; padding: 4px 10px; border-radius: 999px;
+    background: #1b2236; color: var(--accent); border: 1px solid var(--line);
+  }
+  .result { margin-top: 14px; font-size: 14px; color: var(--text); }
+  .result b { color: var(--accent); }
+
+  .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+  .skills .chip { font-size: 14px; padding: 8px 16px; }
+
+  .about { display: grid; grid-template-columns: 1fr; gap: 14px; max-width: 700px; color: var(--muted); font-size: 17px; }
+  .about strong { color: var(--text); }
+
+  .contact { text-align: center; }
+  .contact .btns { justify-content: center; }
+
+  footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 14px; text-align: center; }
+
+  @media (max-width: 560px) {
+    .nav nav a { margin-left: 14px; font-size: 14px; }
+    .hero { padding: 70px 0 50px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="logo">Pijus</a>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <span class="tag">Open to projects and internships</span>
+    <h1>I build <span class="grad">AI automations</span> that save time.</h1>
+    <p>I'm a finance student who learns by building. I connect AI, n8n and Google Sheets into workflows that run on their own.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">View my projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="sub">These are sample cards. They will be replaced with your real projects.</p>
+      <div class="grid">
+
+        <article class="card">
+          <div class="shot">Workflow screenshot goes here</div>
+          <h3>Project title 1</h3>
+          <p>A short description: what problem it solved and how it works. For example, automatic intake of enquiries and logging them into a CRM sheet.</p>
+          <div class="chips"><span class="chip">n8n</span><span class="chip">Google Sheets</span></div>
+          <p class="result"><b>Result:</b> a real number or outcome goes here.</p>
+        </article>
+
+        <article class="card">
+          <div class="shot">Demo screenshot goes here</div>
+          <h3>Project title 2</h3>
+          <p>For example, a voice assistant that answers calls and books appointments.</p>
+          <div class="chips"><span class="chip">Vapi</span><span class="chip">ElevenLabs</span></div>
+          <p class="result"><b>Result:</b> a real number or outcome goes here.</p>
+        </article>
+
+        <article class="card">
+          <div class="shot">Screenshot goes here</div>
+          <h3>Project title 3</h3>
+          <p>For example, a financial data report that updates automatically.</p>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Sheets</span></div>
+          <p class="result"><b>Result:</b> a real number or outcome goes here.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p class="sub">Who I am and what I work with.</p>
+      <div class="about">
+        <p>Finance student at <strong>Kaunas University of Technology (KTU), Faculty of Economics and Business</strong>, specializing in analytics and financial technologies.</p>
+        <p>I learn by building, from the first prototype to a working solution. My goal is to develop a high-value skill in automation and later start my own company.</p>
+      </div>
+      <h2 style="margin-top:40px;font-size:22px">Tools</h2>
+      <div class="skills" style="margin-top:14px">
+        <span class="chip">n8n</span><span class="chip">Google Sheets</span>
+        <span class="chip">Vapi</span><span class="chip">ElevenLabs</span>
+        <span class="chip">Claude</span><span class="chip">Python (learning)</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p class="sub">Have an idea or a project in mind? Send me a message.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:YOUR_EMAIL">Email</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR_PROFILE" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Pijus</div>
+</footer>
+
+</body>
+</html>
